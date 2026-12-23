@@ -7,10 +7,10 @@ document.addEventListener('DOMContentLoaded', () => {
   // ---------- Typing Animation ----------
   const typedTextEl = document.querySelector('.typed-text');
   const phrases = [
+    'DevOps Engineer',
     'Software Developer',
     'AWS & Cloud Enthusiast',
-    'Backend Developer',
-    'DevOps Learner'
+    'Backend Developer'
   ];
   let phraseIndex = 0;
   let charIndex = 0;
